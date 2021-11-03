@@ -7,3 +7,4 @@ Welcome to the Apache InLong(incubating) wiki!
 ### InLong Improvement Proposal (IIP)
 #### Proposed
 * [IIP-1: Introduce flink to dataproxy module](https://github.com/apache/incubator-inlong/issues/1599)
+* [IIP-2: InLong audit](https://github.com/apache/incubator-inlong/issues/1738)
