@@ -22,7 +22,7 @@ After clone is completed, `origin` will linked to the remote fork address on git
 ### 2.2 Add apache/inlong to local repository's remote branch upstream
 
 ```shell
-cd  incubator-inlong
+cd  inlong
 git remote add upstream https://github.com/apache/inlong.git
 ```
 
@@ -31,7 +31,7 @@ git remote add upstream https://github.com/apache/inlong.git
 ```shell
 git remote -v
 origin    https://github.com/<your_github_name>/inlong.git (fetch)
-origin    https://github.com/<your_github_name>/incubator-inlong.git(push)
+origin    https://github.com/<your_github_name>/inlong.git(push)
 upstream  https://github.com/apache/inlong.git (fetch)
 upstream  https://github.com/apache/inlong.git (push)
 ```
