@@ -65,7 +65,7 @@ git push origin INLONG-123
 
 ## 3. Open a Pull Request
 ### 3.1 Open your github repository page
-   `https://github.com/<your_github_name>/incubator-inlong`
+   `https://github.com/<your_github_name>/inlong`
 ### 3.2. Switch branch
    Switch to committed branch `INLONG-123`
 ### 3.3. New pull request
