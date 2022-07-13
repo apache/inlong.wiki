@@ -1,39 +1,39 @@
 ## 0. Preface
 Apache InLong uses github's Pull Request (PR) to receive contributed code. This document will introduce the process of code commit in detail.
 
-- InLong code base：https://github.com/apache/incubator-inlong
+- InLong code base：https://github.com/apache/inlong
 
-- InLong website base：https://github.com/apache/incubator-inlong-website
+- InLong website base：https://github.com/apache/inlong-website
 
 ## 1. Fork the repository
 
-Open [apache/incubator-inlong](https://github.com/apache/incubator-inlong) 's github page, clicking on the `fork` button at the top right to fork.
+Open [apache/inlong](https://github.com/apache/inlong) 's github page, clicking on the `fork` button at the top right to fork.
 
 ## 2. Configure git and commit changes
 
 ### 2.1 Clone your fork to your local machine
 
 ```shell
-git clone https://github.com/<your_github_name>/incubator-inlong.git
+git clone https://github.com/<your_github_name>/inlong.git
 ```
 
 After clone is completed, `origin` will linked to the remote fork address on github by default.
 
-### 2.2 Add apache/incubator-inlong to local repository's remote branch upstream
+### 2.2 Add apache/inlong to local repository's remote branch upstream
 
 ```shell
 cd  incubator-inlong
-git remote add upstream https://github.com/apache/incubator-inlong.git
+git remote add upstream https://github.com/apache/inlong.git
 ```
 
 ### 2.3 Check remote repository settings
               
 ```shell
 git remote -v
-origin    https://github.com/<your_github_name>/incubator-inlong.git (fetch)
+origin    https://github.com/<your_github_name>/inlong.git (fetch)
 origin    https://github.com/<your_github_name>/incubator-inlong.git(push)
-upstream  https://github.com/apache/incubator-inlong.git (fetch)
-upstream  https://github.com/apache/incubator-inlong.git (push)
+upstream  https://github.com/apache/inlong.git (fetch)
+upstream  https://github.com/apache/inlong.git (push)
 ```
 
 There will be two repositories: `origin` (own repository) and `upstream` (official repository).
