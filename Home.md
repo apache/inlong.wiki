@@ -9,4 +9,4 @@ Welcome to the Apache InLong(incubating) wiki!
 * [IIP-1: Introduce flink to dataproxy module](https://github.com/apache/incubator-inlong/issues/1599)
 * [IIP-2: InLong audit](https://github.com/apache/incubator-inlong/issues/1738)
 * [IIP-3: InLong plugin architecture](https://github.com/apache/incubator-inlong/issues/1780)
-* [IIP-3: Add lightweight Data integration in InLong Sort](https://github.com/apache/inlong/issues/3658)
+* [IIP-4: Add lightweight Data integration in InLong Sort](https://github.com/apache/inlong/issues/3658)
